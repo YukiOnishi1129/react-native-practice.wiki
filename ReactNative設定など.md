@@ -33,3 +33,22 @@ emulator-5554   device
 ```
 npx react-native run-android
 ```
+
+### デバッグ
+#### ios
+- Command + Dでデバッグメニューを開く
+- show inspectorをクリック
+- react-devtoolsを起動
+```
+react-devtools &
+```
+- カーソルを当てた要素をreac-devtoolsで確認できる
+
+#### android
+- Command + Mでデバックメニューを開く
+- Toggle Inspectorをクリック
+- react-devtoolsを起動
+```
+react-devtools &
+```
+- カーソルを当てた要素をreac-devtoolsで確認できる
