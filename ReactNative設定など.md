@@ -19,6 +19,17 @@ npx react-native run-ios
 
 ### ローカル環境起動(android)
 - Androidエミュレーターを立ち上げてからコマンド実行
+
+#### エミュレーターが起動しているか確認するコマンド
+```
+adb devices
+
+以下のような項目が表示されたらエミュレーターが起動している
+List of devices attached
+emulator-5554   device
+```
+
+#### Androidエミュレーターでアプリを起動
 ```
 npx react-native run-android
 ```
