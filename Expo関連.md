@@ -78,3 +78,34 @@ expo install firebase
 ```
 
 [firestoreのreferenceとかsnapshotで混乱したので整理してみた](https://qiita.com/takahi5/items/a07cc77f6f11c1bd973c)
+
+### firestore
+### 複数フィールドを検索する場合、indexの設定が必要
+- name == "ビスとろ" AND place == "品川"
+- score > 4 AND place === '品川'
+- place == '品川' ORDER BY score など
+#### 単一の場合は明示的にindexが定義されるので問題ない
+
+### indexの登録方法
+- まずクエリを実行しエラーログを表示させる
+```
+try {
+    const snapshot = await firebase
+      .firestore()
+      .collection("shops")
+      .where("place", "==", "品川")
+      .orderBy("score", "desc") // scoreの高い順にソート表示
+      .get();
+    const shops = snapshot.docs.map((doc) => doc.data() as Shop);
+    return shops;
+  } catch (err) {
+    console.log(err);
+    return [];
+  }
+```
+
+- ターミナルにエラーログが表示されるので、そのurlに飛んでインデックスを追加する
+```
+The query requires an index. You can create it here:
+https://console.firebase.google.com/v1/r/project/shop-review-736f1/firestore/indexes?create_composite=Ck9wcm9qZWN0cy9zaG9wLXJldmlldy03MzZmMS9kYXRhYmFzZXMvKGRlZmF1bHQpL2NvbGxlY3Rpb25Hcm91cHMvc2hvcHMvaW5kZXhlcy9fEAEaCQoFcGxhY2UQARoJCgVzY29yZRACGgwKCF9fbmFtZV9fEAI
+```
