@@ -65,6 +65,11 @@ import { FontAwesome } from "@expo/vector-icons";
 />
 ```
 
+## React Native関連
+### FlatList
+- リスト表示
+[FlatList](https://reactnative.dev/docs/flatlist)
+
 ## Firebaseとの連携
 [Using Firebase](https://docs.expo.io/guides/using-firebase/)
 
