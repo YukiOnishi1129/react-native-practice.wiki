@@ -52,7 +52,20 @@ if (!firebase.apps.length) {
   firebase.initializeApp(Constants.manifest.extra.firebase);
 }
 ````
-### Firebaseとの連携
+### expoのアイコン
+[ @expo/vector-icons@12.0.2](https://icons.expo.fyi/)
+
+```
+import { FontAwesome } from "@expo/vector-icons";
+
+// 使用例
+<FontAwesome
+  style={starStyle}
+  name={score >= 1 ? "star" : score >= 0.5 ? "star-half-o" : "star-o"}
+/>
+```
+
+## Firebaseとの連携
 [Using Firebase](https://docs.expo.io/guides/using-firebase/)
 
 ```
