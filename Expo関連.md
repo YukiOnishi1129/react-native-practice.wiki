@@ -10,6 +10,18 @@ npm install -g expo-cli
 expo init プロジェクト名
 ```
 
+### expo 起動コマンド
+```
+expo start
+```
+
+### expoで定数を扱う
+[Constants](https://docs.expo.io/versions/latest/sdk/constants/)
+```
+インストール
+expo install expo constants
+```
+
 ### Firebaseとの連携
 [Using Firebase](https://docs.expo.io/guides/using-firebase/)
 
