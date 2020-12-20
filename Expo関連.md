@@ -16,3 +16,5 @@ expo init プロジェクト名
 ```
 expo install firebase
 ```
+
+[firestoreのreferenceとかsnapshotで混乱したので整理してみた](https://qiita.com/takahi5/items/a07cc77f6f11c1bd973c)
