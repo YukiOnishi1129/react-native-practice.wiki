@@ -75,13 +75,30 @@ import { FontAwesome } from "@expo/vector-icons";
 
 [【公式】Getting started](https://reactnavigation.org/docs/getting-started/)
 
+````
+yarn add @react-navigation/native
+
+// expo プロジェクトならinstall
+expo install react-native-gesture-handler react-native-reanimated react-native-screens react-native-safe-area-context @react-native-community/masked-view
+````
+
 ### StackNavigator
+- 画面が上に重なるような描画を実現
 
 [createStackNavigator](https://reactnavigation.org/docs/stack-navigator/)
 
+````
+yarn add @react-navigation/stack
+````
+
 ### BottomTabNavigator
+- 画面の下にタブが表示される
+
 [createBottomTabNavigator](https://reactnavigation.org/docs/bottom-tab-navigator/)
 
+````
+yarn add @react-navigation/bottom-tabs
+````
 
 ## Firebaseとの連携
 [Using Firebase](https://docs.expo.io/guides/using-firebase/)
