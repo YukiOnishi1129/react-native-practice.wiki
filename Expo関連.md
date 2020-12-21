@@ -72,11 +72,15 @@ import { FontAwesome } from "@expo/vector-icons";
 
 ### React Navigation
 [React Navigation](https://docs.expo.io/guides/routing-and-navigation/)
+
 [【公式】Getting started](https://reactnavigation.org/docs/getting-started/)
 
 ### StackNavigator
 
+[createStackNavigator](https://reactnavigation.org/docs/stack-navigator/)
+
 ### BottomTabNavigator
+[createBottomTabNavigator](https://reactnavigation.org/docs/bottom-tab-navigator/)
 
 
 ## Firebaseとの連携
