@@ -70,6 +70,15 @@ import { FontAwesome } from "@expo/vector-icons";
 - リスト表示
 [FlatList](https://reactnative.dev/docs/flatlist)
 
+### React Navigation
+[React Navigation](https://docs.expo.io/guides/routing-and-navigation/)
+[【公式】Getting started](https://reactnavigation.org/docs/getting-started/)
+
+### StackNavigator
+
+### BottomTabNavigator
+
+
 ## Firebaseとの連携
 [Using Firebase](https://docs.expo.io/guides/using-firebase/)
 
