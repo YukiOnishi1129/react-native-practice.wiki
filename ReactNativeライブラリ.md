@@ -103,3 +103,15 @@ export const HomeStackNavigator = () => {
 ````
 yarn add @react-navigation/bottom-tabs
 ````
+
+## TypeScript
+### 画面遷移の型情報
+[Type checking with TypeScript](https://reactnavigation.org/docs/typescript/)
+
+```
+type RootStackParamList = {
+  Home: undefined;
+  Profile: { userId: string };
+  Feed: { sort: 'latest' | 'top' } | undefined;
+};
+```
