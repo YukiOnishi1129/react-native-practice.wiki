@@ -104,6 +104,10 @@ export const HomeStackNavigator = () => {
 yarn add @react-navigation/bottom-tabs
 ````
 
+### Creating a modal stack
+- モーダルの作成
+[Creating a modal stack](https://reactnavigation.org/docs/modal/#creating-a-modal-stack)
+
 ## TypeScript
 ### 画面遷移の型情報
 [Type checking with TypeScript](https://reactnavigation.org/docs/typescript/)
