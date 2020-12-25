@@ -139,3 +139,6 @@ try {
 The query requires an index. You can create it here:
 https://console.firebase.google.com/v1/r/project/shop-review-736f1/firestore/indexes?create_composite=Ck9wcm9qZWN0cy9zaG9wLXJldmlldy03MzZmMS9kYXRhYmFzZXMvKGRlZmF1bHQpL2NvbGxlY3Rpb25Hcm91cHMvc2hvcHMvaW5kZXhlcy9fEAEaCQoFcGxhY2UQARoJCgVzY29yZRACGgwKCF9fbmFtZV9fEAI
 ```
+
+### Firebase匿名認証
+[JavaScript を使用して Firebase 匿名認証を行う](https://firebase.google.com/docs/auth/web/anonymous-auth?hl=ja)
