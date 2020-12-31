@@ -186,3 +186,26 @@ https://console.firebase.google.com/v1/r/project/shop-review-736f1/firestore/ind
 
 ### Firebase匿名認証
 [JavaScript を使用して Firebase 匿名認証を行う](https://firebase.google.com/docs/auth/web/anonymous-auth?hl=ja)
+
+### Clound Function
+- アプリ側で実行できるもの(サーバーサイド)
+
+#### できること
+- FireStoreの更新時に実行
+- 定期的な実行(バッチ処理)
+- 外部からのhttp呼び出し(公開API)
+
+#### 準備
+- firebase CLIインストール
+[Firebase CLI リファレンス](https://firebase.google.com/docs/cli)
+[はじめに: 最初の関数の記述、テスト、デプロイ](https://firebase.google.com/docs/functions/get-started)
+
+```
+// デプロイコマンド
+firebase deploy --only functions
+
+// Blazeプラン出ないと失敗する
+```
+- Cloud Functionの土台準備
+
+- Cloud Functionのデプロイ
