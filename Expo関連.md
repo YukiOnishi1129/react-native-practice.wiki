@@ -240,3 +240,45 @@ functions/srx/index.tsで処理を実行
 firebase deploy --only functions
 ```
 
+#### Cloud Firestoreのセキュリティルール
+[Cloud Firestore セキュリティ ルールを使ってみる](https://firebase.google.com/docs/firestore/security/get-started?hl=ja)
+
+##### 本番に公開する前に設定する必要あり
+
+- Cloud Firestoireの「ルール」を変更
+
+````
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // shopドキュメントの権限
+    match /shops/{shopId} {
+      // userIdがある場合、readできる
+      allow read : if request.auth.uid != null;
+    }
+    match /shops/{shopId}/reviews/{reviewId} {
+      allow read : if request.auth.uid != null;
+      allow create: if request.auth.uid != null;
+    }
+    match /users/{userId} {
+      allow read: if request.auth.uid == userId;
+      allow create, update : if request.auth.uid == userId;
+    }
+  }
+}
+````
+
+- Cloud Storageの「ルール」を変更
+
+```
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // 全てのpathにて実行
+    match /{allPaths=**} {
+      // 認証されている場合、readとcreateのみ有効
+      allow read, create: if request.auth != null;
+    }
+  }
+}
+```
