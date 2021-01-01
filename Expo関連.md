@@ -282,3 +282,33 @@ service firebase.storage {
   }
 }
 ```
+
+#### 全文検索
+Cloud Firestoreは検索をサポートしていない。
+
+##### Algolia
+- サードパーティのツール
+  - 検索に特化したSaas
+[全文検索](https://firebase.google.com/docs/firestore/solutions/search)
+
+- algoliaのアカウント作成
+https://www.algolia.com/
+
+algoliaの設定についてはこちら
+https://www.udemy.com/course/react-native-firebase/learn/lecture/21271812#questions/13571406
+
+- API Keyなど機密情報を使用する際はこちら
+[プロジェクトの環境構成を設定する](https://firebase.google.com/docs/functions/config-env)
+
+````
+// コマンドを実行 keyは各自代入
+// firebaseにkeyを保存する
+firebase functions:config:set algolia.id="" algolia.key=""
+
+// 保存されたかを確認する
+firebase functions:config:get
+
+//コード上で使用する際は、functions.config()を使用する
+https://firebase.google.com/docs/functions/config-env#access_environment_configuration_in_a_function
+
+````
