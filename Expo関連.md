@@ -312,3 +312,9 @@ firebase functions:config:get
 https://firebase.google.com/docs/functions/config-env#access_environment_configuration_in_a_function
 
 ````
+
+- algoliaの必要なライブラリをインストール
+
+````
+yarn add algoliasearch
+````
