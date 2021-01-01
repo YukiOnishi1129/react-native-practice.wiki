@@ -200,12 +200,32 @@ https://console.firebase.google.com/v1/r/project/shop-review-736f1/firestore/ind
 [Firebase CLI リファレンス](https://firebase.google.com/docs/cli)
 [はじめに: 最初の関数の記述、テスト、デプロイ](https://firebase.google.com/docs/functions/get-started)
 
+
+- Cloud Functionの土台準備
+
+- Cloud Functionのデプロイ
+
 ```
 // デプロイコマンド
 firebase deploy --only functions
 
 // Blazeプラン出ないと失敗する
 ```
-- Cloud Functionの土台準備
+#### Cloud Functionsの記載
+[Cloud Firestore トリガー](https://firebase.google.com/docs/functions/firestore-events)
+[バッチ書き込み](https://firebase.google.com/docs/firestore/manage-data/transactions#batched-writes)
+[コレクション グループクエリ](https://firebase.google.com/docs/firestore/query-data/queries#collection-group-query)
 
-- Cloud Functionのデプロイ
+- 型定義のsymlink (シンボリックリンク)
+cloud function用のリポジトリに、ReactNativeリポジトリと連携するようにシンボリックリンクを定義する
+
+````
+ln -s [symlinkを貼る対象のパス]
+
+例
+ln -s ../../../shop-review-app/src/types 
+
+````
+
+シンボリックリンクを実施することで、shop-reviews-firebase/functions/src/typesにReactNativeリポジトリと同じ型定義を設定する
+
