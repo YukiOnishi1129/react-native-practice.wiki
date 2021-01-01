@@ -229,3 +229,9 @@ ln -s ../../../shop-review-app/src/types
 
 シンボリックリンクを実施することで、shop-reviews-firebase/functions/src/typesにReactNativeリポジトリと同じ型定義を設定する
 
+functions/srx/index.tsで処理を実行
+- コレクショングループで対象のidのデータを一括検索
+- バッチ処理(batch.updateとbatch.commit)で更新実施
+※ collection group用にindexを設定する必要がある。
+
+
