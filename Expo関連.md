@@ -234,4 +234,9 @@ functions/srx/index.tsで処理を実行
 - バッチ処理(batch.updateとbatch.commit)で更新実施
 ※ collection group用にindexを設定する必要がある。
 
+※cloud functionsのコードを修正したのちに、firebaseにデプロイする必要がある
+```
+// デプロイコマンド
+firebase deploy --only functions
+```
 
