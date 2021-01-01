@@ -119,3 +119,19 @@ type RootStackParamList = {
   Feed: { sort: 'latest' | 'top' } | undefined;
 };
 ```
+
+## push通知
+[Push Notifications Overview](https://docs.expo.io/push-notifications/overview/)
+
+- expoにターミナル上でログインする必要あり
+
+````
+expo login
+
+```
+
+- push通知はCloufd Functionsのスケジュール設定を使うと便利
+[関数のスケジュール設定](https://firebase.google.com/docs/functions/schedule-functions)
+
+- push通知を送付するライブラリ
+[expo-server-sdk-node](https://github.com/expo/expo-server-sdk-node)
